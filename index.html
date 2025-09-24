@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="output.css" rel="stylesheet">
+</head>
+<body class="h-screen flex justify-center items-center bg-white">
+  <div id="container" class="w-150 flex justify-center items-center bg-slate-300 rounded-sm shadow-2xl" >
+      <div id="innercontainer" class="w-[90%]">
+            <h2 class="text-center  text-2xl font-bold py-2">Tip Calculator</h2>
+            <p class="py-2">Enter the bill amount and tip percentage to calcuate the total</p>
+            <form action="">
+                  <div id="bill">
+                        <label for="bill" class="inline-block pb-1">Bill Amount:</label>
+                        <br>
+                  <input id="billamount" type="number" class="border-1 border-gray-500 outline-none w-[100%] text-sm py-1 pl-1 text-gray-500 appearance-none
+                  [appearance:textfield]
+                  [&::-webkit-inner-spin-button]:appearance-none
+                  [&::-webkit-outer-spin-button]:appearance-none
+                  [-moz-appearance:textfield]">
+                  </div>
+                  <div id="tip" class="my-2">
+                        <label for="tip" class="inline-block pb-1" >Tip Percentage:</label>
+                        <br>
+                  <input id="tipamount" type="number" class="border-1 border-gray-500 outline-none w-[100%] text-sm py-1 pl-1 text-gray-500 appearance-none
+                  [appearance:textfield]
+                  [&::-webkit-inner-spin-button]:appearance-none
+                  [&::-webkit-outer-spin-button]:appearance-none
+                  [-moz-appearance:textfield]">
+                  </div>
+                  <button id="calculate" class="w-[100%] bg-green-800 hover:bg-green-500 cursor-pointer border-none outline-none rounded-sm py-1 text-white text-md tracking-wider">CALCULATE</button>
+                  <button id="refresh"class="w-[100%] bg-green-800 hover:bg-green-500 cursor-pointer border-none outline-none rounded-sm py-1 text-white text-md tracking-wider my-2" >Clear</button>
+            </form>
+            <p class="py-1">Total: <span>0</span></p>
+      </div>
+            
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
